@@ -1,0 +1,16 @@
+timestamp,user,action,details
+2026-05-08T07:18:39Z,system,initialize_admin,Created default admin account
+2026-05-08T10:32:35Z,solomon,login,Logged in as admin
+2026-05-08T10:37:31Z,solomon,login,Logged in as admin
+2026-05-08T10:43:48Z,solomon,login,Logged in as admin
+2026-05-08T15:47:36Z,solomon,login,Logged in as admin
+2026-05-08T15:53:53Z,solomon,login,Logged in as admin
+2026-05-08T15:57:10Z,solomon,login,Logged in as admin
+2026-05-08T16:12:24Z,solomon,login,Logged in as admin
+2026-05-08T16:15:40Z,solomon,terminate_session,Terminated d9f6708b4c514fa7b2e9cd7e0ec956e2
+2026-05-08T16:17:20Z,solomon,delete_user,Deleted admin
+2026-05-08T16:19:06Z,reporter123,login,Logged in as admin
+2026-05-08T16:22:35Z,reporter123,login,Logged in as admin
+2026-05-08T16:31:45Z,solomon,login,Logged in as admin
+2026-05-08T18:25:46Z,solomon,login,Logged in as admin
+2026-05-08T19:16:29Z,solomon,login,Logged in as admin
